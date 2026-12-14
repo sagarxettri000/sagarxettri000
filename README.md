@@ -23,8 +23,8 @@ framework. I test what I build and I write down the limits in the README.
 | --- | --- | --- |
 | **Hospital Management SaaS** *(private)* · [live demo](https://hms-saas-tau.vercel.app) | Multi-tenant hospital management: patients, appointments, pharmacy, billing, roles and permissions, two-factor login and an audit log. 30 modules in one monorepo. | Next.js, NestJS, Prisma, PostgreSQL |
 | [Ledgerly](https://github.com/sagarxettri000/ledgerly-personal-finance) · [live demo](https://ledgerly-personal-finance-eta.vercel.app) | Personal finance app on a real double-entry ledger: budgets, bills, debts, multi-currency, receipts. Native Android client. | Next.js, TypeScript, PostgreSQL, Kotlin |
-| [OfflinePOS](https://github.com/sagarxettri000/offline-pos) *(private)* | Free offline point of sale for shops: billing, stock, tax invoice, reports, checked backups. Runs with no internet. | Python, SQLite, PWA |
-| [Healthcare HRMS](https://github.com/sagarxettri000/healthcare-hrms) *(private)* | Staff side of the Swasthya hospital platform: login, revocable sessions, RBAC, append-only audit log, ADRs and CI gates. | Next.js, Prisma, PostgreSQL |
+| **OfflinePOS** *(private)* | Free offline point of sale for shops: billing, stock, tax invoice, reports, checked backups. Runs with no internet. | Python, SQLite, PWA |
+| **Healthcare HRMS** *(private)* | Staff side of the Swasthya hospital platform: login, revocable sessions, RBAC, append-only audit log, ADRs and CI gates. | Next.js, Prisma, PostgreSQL |
 | [Heaven Cafe & Banquet](https://github.com/sagarxettri000/heaven-cafe-banquet) | Bilingual English/Nepali restaurant site: menu, gallery and a booking form with its own API. | HTML, Cloudflare Workers, D1 |
 
 ## Tools I use
